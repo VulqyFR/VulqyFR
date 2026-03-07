@@ -7,7 +7,7 @@
 ## 🙋🏻‍♂️ About Me
 
 - 🔭 I’m currently working on tons of projects
-- 🌱 I’m currently learning **Next.js 14, React 18, Rust 1.8, TailwindCSS**
+- 🌱 I’m currently working on **Next.js 16, React 19, Rust 1.94, TailwindCSS v4, Golang 1.24**
 - 🎯 Passionate about IT in general
 
 ---
