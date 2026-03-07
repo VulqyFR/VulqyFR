@@ -14,7 +14,7 @@
 
 ## 🛠️ My Skills
 
-- **Languages & Frameworks**: Next.js, React, Rust, TailwindCSS, GitHub Actions, C#, Python (I know React is not a framework)
+- **Languages & Frameworks**: Next.js, React, Rust, TailwindCSS, Golang
 - **Tools**: GitHub, VSCode, Docker, CI/CD
 
 ---
