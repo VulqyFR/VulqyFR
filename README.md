@@ -8,14 +8,14 @@
 
 - 🔭 I’m currently working on tons of projects
 - 🌱 I’m currently working with **Tanstack Start (React), TailwindCSS, Rust, Golang, Node (JS)**
-- 🧪 I used to code in **C, C#, Python**
+- 🧪 I used to code in **C, C#, Python, Next.JS**
 - 🎯 Passionate about IT in general
 
 ---
 
 ## 🛠️ My Skills
 
-- **Languages & Frameworks**: Next.js, Tanstack Start, React, Rust, TailwindCSS, Golang
+- **Languages & Frameworks & Libs**: React, Rust, TailwindCSS, Golang, Tanstack Start, Next.JS
 - **Tools**: GitHub, VSCode, Docker, CI/CD
 
 ---
