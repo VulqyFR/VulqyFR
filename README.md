@@ -7,14 +7,15 @@
 ## 🙋🏻‍♂️ About Me
 
 - 🔭 I’m currently working on tons of projects
-- 🌱 I’m currently working on **Next.js 16, React 19, Rust 1.94, TailwindCSS v4, Golang 1.24**
+- 🌱 I’m currently working with **Tanstack Start (React), TailwindCSS, Rust, Golang, Node (JS)**
+- 🧪 I used to code in **C, C#, Python**
 - 🎯 Passionate about IT in general
 
 ---
 
 ## 🛠️ My Skills
 
-- **Languages & Frameworks**: Next.js, React, Rust, TailwindCSS, Golang
+- **Languages & Frameworks**: Next.js, Tanstack Start, React, Rust, TailwindCSS, Golang
 - **Tools**: GitHub, VSCode, Docker, CI/CD
 
 ---
