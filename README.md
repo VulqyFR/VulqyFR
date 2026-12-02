@@ -14,7 +14,8 @@ I design, build, and secure production web applications, business tools, and hig
 - **Infrastructure:** Docker containerization & production hardening
 
 ### 🚀 Current Project
-- **Vicket** *(Private)* - Multi-tenant white-label customer support platform built with **Go, PostgreSQL, Redis & Next.js** (automated workflows, RBAC, multi-org isolation).
+- **Vicket** *(Private)* - Multi-tenant white-label customer support platform built with **Go, PostgreSQL, Redis & Tanstack Start (React)** (automated workflows, RBAC, multi-org isolation).
+- **Hypervis** *(Private)* - Multi-tenant multi-compagny SaaS made for sys admins * (automated workflows, RBAC, multi-org isolation).
 
 ---
 
