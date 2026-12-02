@@ -1,39 +1,52 @@
-# Hi there i'm Elvin Chauvel ! 👋🏼
+### Hi, I'm Elvin Chauvel 👋
 
-### I am currently a student developer and in my third year of study at CESI
+**Backend Go & Fullstack Developer (React / PostgreSQL) · Application Security**
+📍 Normandy / Paris, France - Available for freelance missions (Remote / Hybrid)
 
----
-
-## 🙋🏻‍♂️ About Me
-
-- 🔭 I’m currently working on tons of projects
-- 🌱 I’m currently working with **Tanstack Start (React), TailwindCSS, Rust, Golang, Node (JS)**
-- 🧪 I used to code in **C, C#, Python, Next.JS**
-- 🎯 Passionate about IT in general
+I design, build, and secure production web applications, business tools, and high-performance APIs - from architecture to deployment.
 
 ---
 
-## 🛠️ My Skills
+### 🔧 What I Work On
+- **Backend & APIs:** High-performance Go services, PostgreSQL data modeling, Redis caching & scalability
+- **Application Security & Compliance:** Authentication, fine-grained RBAC, multi-tenant isolation, OWASP best practices & GDPR technical compliance
+- **Fullstack & Workflows:** Modern React interfaces (Next.js, TanStack Start) and business workflow automation
+- **Infrastructure:** Docker containerization & production hardening
 
-- **Languages & Frameworks & Libs**: React, Rust, TailwindCSS, Golang, Tanstack Start, Next.JS
-- **Tools**: GitHub, VSCode, Docker, CI/CD
-
----
-
-## 📊 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VulqyFR&layout=compact&theme=default)
-###
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VulqyFR&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=default)
+### 🚀 Current Project
+- **Vicket** *(Private)* - Multi-tenant white-label customer support platform built with **Go, PostgreSQL, Redis & Next.js** (automated workflows, RBAC, multi-org isolation).
 
 ---
 
-## 🏅 Visitor Count
-![](https://api.visitorbadge.io/api/VisitorHit?user=estruyf&repo=vulqyFR&countColor=%237B1E7A)
+### 🛠️ Tech Stack
 
-## 📬 Get in Touch
-- Email: chauvel.elvin@gmail.com
-- LinkedIn: [Linkedin](https://www.linkedin.com/in/elvin-chauvel-69800827a/)
-- Twitter: [Twitter](https://x.com/elvin_chauvel)
-- Portfolio: [Portfolio](https://elvin-chauvel.com)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=go,postgres,redis,react,nextjs,ts,nodejs,rust,docker,linux,git" />
+  </a>
+</p>
 
+---
+
+### 📊 GitHub Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=VulqyFR&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=VulqyFR&theme=tokyonight&hide_border=true" height="150" />
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p align="left">
+  <a href="https://www.malt.fr/profile/elvinchauvel">
+    <img src="https://img.shields.io/badge/Malt-FF5C5C?style=for-the-badge&logo=malt&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/TON-PSEUDO-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ton.email@exemple.com">
+    <img src="https://img.shields.io/badge/Email-20232A?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
